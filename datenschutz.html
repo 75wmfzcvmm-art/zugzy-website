@@ -2,6 +2,8 @@
 <html lang="de">
 <head>
   <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1322" />
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3efe6" />
@@ -43,7 +45,12 @@
     <p>Wenn du deinen chess.com-Namen eingibst, fragt dein Browser direkt bei chess.com (Chess.com, LLC, USA) deine öffentlichen Partien bzw. deine Wertung ab. chess.com erhält dabei deinen Namen und deine IP-Adresse. Die Auswertung der Partien geschieht auf deinem Gerät.</p>
 
     <h2>Rangliste (freiwillig)</h2>
-    <p>Wenn du bei der Rangliste mitmachst, speichern wir bei Supabase (Rechenzentrum in Irland, EU) einen selbst gewählten Spielernamen, eine zufällige Kennung, die Tage, an denen du trainiert hast, und deinen Rekord. Bei jeder Übertragung sieht Supabase technisch bedingt auch deine IP-Adresse. Der Name ist für alle sichtbar. Du kannst den Eintrag jederzeit in der App löschen.</p>
+    <p>Wenn du bei der Rangliste mitmachst, speichern wir bei Supabase (Rechenzentrum in Irland, EU) einen selbst gewählten Spielernamen, eine zufällige Kennung, die Tage, an denen du trainiert hast, und deinen Rekord. Bei jeder Übertragung sieht Supabase technisch bedingt auch deine IP-Adresse. Datenbank und Sicherungen liegen in Irland; Protokolle und Betriebsdaten können Supabase und seine <a href="https://supabase.com/legal/customer-resources/subprocessor-list">Unterauftragnehmer</a> auch außerhalb der EU verarbeiten, abgesichert durch einen Vertrag zur Auftragsverarbeitung und die EU-Standardvertragsklauseln. Der Name ist für alle sichtbar. Du kannst den Eintrag jederzeit in der App löschen.</p>
+    <p>Mitmachen kannst du erst ab 16 Jahren. Vor dem Eintrag bestätigst du das mit einem Häkchen; wir speichern den Zeitpunkt dieser Bestätigung. Trainieren kannst du in jedem Alter, ohne dass Daten dein Gerät verlassen.</p>
+    <p>Zum Schutz vor Massen-Anmeldungen speichern wir beim Anlegen eines Namens einen mit einem geheimen Schlüssel gebildeten Prüfwert deiner IP-Adresse und löschen ihn nach einem Tag. Rechtsgrundlage ist unser berechtigtes Interesse, die Rangliste vor Missbrauch zu schützen (Art. 6 Abs. 1 lit. f DSGVO).</p>
+
+    <h2>Kontakt per E-Mail</h2>
+    <p>Wenn du uns schreibst, etwa über „Problem melden“ in der App, öffnet sich dein eigenes Mailprogramm. Du siehst vorher, was in der Nachricht steht (App-Version, Art des Aufrufs und gegebenenfalls die letzte Fehlermeldung). Mails an support@zugzy.app leitet unser Domain-Anbieter Namecheap (USA) an ein Postfach bei Yahoo (USA) weiter. Wir nutzen deine Nachricht nur, um dir zu antworten, und löschen sie, wenn die Sache erledigt ist.</p>
 
     <h2>Deine Rechte</h2>
     <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Schreib uns dazu an <a href="mailto:support@zugzy.app">support@zugzy.app</a>.</p>
@@ -52,6 +59,7 @@
     <span>© 2026 Zugzy</span>
     <a href="/support.html">Hilfe &amp; Kontakt</a>
     <a href="/datenschutz.html">Datenschutz</a>
+    <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a>
   </footer>
 </div>
 </body>
