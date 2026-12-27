@@ -6,10 +6,11 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1322" />
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3efe6" />
-  <title>Zugzy – Schach-Eröffnungen, die sitzen</title>
-  <meta name="description" content="Zugzy trainiert deine Schach-Eröffnungen: echte Stellungen, Fallen und Kombinationen, mit Wiederholung im richtigen Abstand." />
-  <link rel="icon" href="/assets/favicon-32.png" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6ecf5" />
+  <title>Zugzy: Schach-Eröffnungen, die sitzen</title>
+  <meta name="description" content="Zugzy trainiert deine Schach-Eröffnungen: echte Stellungen, Fallen und Wiederholung im richtigen Abstand." />
+  <link rel="icon" type="image/svg+xml" href="/assets/symbol.svg" />
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="preload" href="/assets/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/site.css" />
@@ -17,7 +18,7 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="/"><img src="/assets/apple-touch-icon.png" alt="" width="36" height="36" />Zugzy</a>
+    <a class="brand" href="/"><img src="/assets/symbol.svg" alt="" width="36" height="36" />Zugzy</a>
     <nav aria-label="Seiten">
       <a href="/" aria-current="page">Start</a>
       <a href="/support.html">Hilfe</a>
@@ -26,19 +27,36 @@
   </header>
   <main>
     <section class="hero">
-      <img src="/assets/zugzy.png" alt="Zugzy-Symbol: ein Springer auf dem Schachbrett" width="160" height="160" />
-      <h1>Eröffnungen, die sitzen.</h1>
-      <p class="lead">Zugzy spielt deine Eröffnung bis zur entscheidenden Stelle vor – du findest den richtigen Zug. Was du kannst, kommt seltener, was hakt, öfter.</p>
-      <div class="cta">
-        <a class="btn" href="https://75wmfzcvmm-art.github.io/schach-trainer/">Im Browser starten</a>
-        <a class="btn btn--quiet" href="/support.html">So geht’s</a>
+      <div class="hero__text">
+        <h1>Eröffnungen, die sitzen.</h1>
+        <p class="lead">Zugzy spielt dir eine echte Stellung vor. Du findest den Zug.</p>
+        <div class="cta">
+          <a class="btn" href="https://75wmfzcvmm-art.github.io/schach-trainer/">Kostenlos starten</a>
+        </div>
+        <p class="soon">Läuft im Browser, ohne Konto. Bald auch im App Store.</p>
       </div>
-      <p class="soon">Bald auch im App Store.</p>
+      <picture class="shot">
+        <source media="(prefers-color-scheme: light)" srcset="/assets/training-hell.jpg" />
+        <img src="/assets/training-dunkel.jpg" alt="Training in Zugzy: ein Schachbrett, darüber die Aufgabe, darunter ein Tipp von Gambi" width="585" height="1272" />
+      </picture>
     </section>
-    <section class="cards" aria-label="Was Zugzy kann">
-      <div class="card"><h2>Fallen &amp; Kombinationen</h2><p>Typische Fallen deiner Eröffnung erkennen, selbst stellen und ausweichen.</p></div>
-      <div class="card"><h2>Lernt mit dir</h2><p>Jede Karte kommt genau dann wieder, wenn du sie fast vergessen hättest.</p></div>
-      <div class="card"><h2>Deine eigenen Fehler</h2><p>Aus deinen chess.com-Partien werden Karten – dort, wo du wiederholt Punkte verlierst. (Zugzy ist nicht mit chess.com verbunden.)</p></div>
+
+    <section class="runde">
+      <h2>So läuft eine Runde</h2>
+      <ol>
+        <li><strong>Zusehen.</strong> Neue Züge zeigt dir Gambi zuerst.</li>
+        <li><strong>Selbst ziehen.</strong> Dann bist du dran, mit Tipps, wenn du sie brauchst.</li>
+        <li><strong>Behalten.</strong> Was hakt, kommt bald wieder. Was sitzt, seltener.</li>
+      </ol>
+    </section>
+
+    <section class="gambi">
+      <img src="/assets/gambi.svg" alt="Gambi, das gelbe Fohlen aus Zugzy" width="150" height="163" />
+      <div>
+        <h2>Lerne aus deinen eigenen Partien</h2>
+        <p>Auf Wunsch holt Zugzy deine Partien von chess.com. Fehler, die dir öfter passieren, werden zu Übungen.</p>
+        <p class="soon">Zugzy ist nicht mit chess.com verbunden.</p>
+      </div>
     </section>
   </main>
   <footer>
