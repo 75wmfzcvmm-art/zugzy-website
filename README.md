@@ -6,4 +6,4 @@ Kleine statische Website f체r Zugzy: Start, Hilfe & Kontakt, Datenschutz. Wird �
 - Farben und Schrift wie in der App (`assets/site.css`, Nunito unter SIL Open Font License 1.1).
 - Die App selbst bleibt unter https://75wmfzcvmm-art.github.io/schach-trainer/ (dort liegt der Lernstand der Nutzer).
 
-Offen: Impressum (Adresse, siehe Rechts-Todo Punkt 1) und rechtlich gepr체fte Datenschutzerkl채rung (Punkt 2).
+Offen: rechtlich gepr체fte Datenschutzerkl채rung.
